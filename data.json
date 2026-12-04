@@ -1,0 +1,31 @@
+[
+  {
+    "name": "sahil",
+    "age": 34,
+    "Phone": 45621,
+    "email": "fghj",
+    "pin": 1234,
+    "accountNo.": "#0F1y2",
+    "balance": 0
+  },
+  {
+    "name": "rishi",
+    "age": 23,
+    "Phone": 1246,
+    "email": "sdfg",
+    "pin": 1234,
+    "accountNo.": "916X@c",
+    "balance": 0
+  },
+  {
+    "name": "Anuj mishra",
+    "age": 22,
+    "Phone": "9685472432",
+    "email": "anujmishragora@gmail.com",
+    "accountNo.": "z^X509",
+    "balance": 0,
+    "transactions": [],
+    "pin_salt": "07717eaaaa3190b2",
+    "pin_hash": "32e3d7dbca725e880106f621177203a9df372b52a7cbed2936ca8acdca90c700"
+  }
+]
